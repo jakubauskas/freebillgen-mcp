@@ -4,6 +4,12 @@ Connect your FreeBillGen account to the Grok Build Agents Window (formerly Curso
 
 ## Connect your account
 
+The plugin is free to install. It requires a FreeBillGen account with workspace access. [Check current plans and trial terms](https://freebillgen.com/pricing). A manual PDF from the public generator does not require the connector or a workspace.
+
+### Grok chat
+
+In [Grok connectors](https://grok.com/connectors), choose **Add a custom connector**. Enter **FreeBillGen** as the name and `https://freebillgen.com/mcp/account` as the server URL. Leave headers empty. Choose **Add MCP**, sign in on FreeBillGen and review the requested permissions. An administrator must enable the connector for Grok Business or Enterprise. Chat uses the remote tools. The two packaged skills below are for Grok Build.
+
 ### Agents Window or Cursor editor
 
 1. Place the plugin folder at `~/.cursor/plugins/local/freebillgen/`, keeping `.cursor-plugin/plugin.json`, `mcp.json`, `skills/`, and `assets/` together. On Windows this path starts at `%USERPROFILE%\.cursor\plugins\local\freebillgen\`.
@@ -46,10 +52,16 @@ The overdue review uses remaining balances, includes partial payments and checks
 
 Use settings in FreeBillGen to review or revoke access under **Settings → Assistants**. Drafts and reminder proposals wait in FreeBillGen for the account owner. The owner reviews the draft and saves it, or reviews the reminder and sends it. Keep temporary PDF links and personalized results in a private conversation. Only the information required by a workflow should be included in the chat.
 
+## Data and support
+
+FreeBillGen sends the description for each requested invoice draft to Google Gemini or, where configured and suitable, your connected AI provider. A connected assistant can propose up to 20 drafts and reminders per day. Reading account data and preparing reminders do not use FreeBillGen AI credits. FreeBillGen cannot issue an invoice or send a reminder through this connector.
+
+[Privacy](https://freebillgen.com/privacy) · [Terms](https://freebillgen.com/terms) · [Assistant help](https://freebillgen.com/connect-ai-assistant) · [Contact MB Libranet](mailto:info@freebillgen.com)
+
 ## License
 
 The plugin configuration, documentation, and skill files are available under the [MIT License](LICENSE). The FreeBillGen logo and branding are reserved. See the [notice](NOTICE).
 
 ## References
 
-[FreeBillGen assistant guide](https://freebillgen.com/connect-ai-assistant) · [Grok Build plugins](https://docs.grok.com/build/agents-window/plugins#test-plugins-locally) · [Grok Build MCP](https://docs.grok.com/build/agents-window/mcp) · [Grok Build terminal plugins](https://docs.grok.com/build/features/skills-plugins-marketplaces.md) · [Grok Build terminal MCP](https://docs.grok.com/build/features/mcp-servers)
+[FreeBillGen assistant guide](https://freebillgen.com/connect-ai-assistant) · [Grok Build plugins](https://docs.grok.com/build/agents-window/plugins#test-plugins-locally) · [Grok Build MCP](https://docs.grok.com/build/agents-window/help/customization/mcp) · [Grok Build terminal plugins](https://docs.grok.com/build/features/skills-plugins-marketplaces.md) · [Grok Build terminal MCP](https://docs.grok.com/build/features/mcp-servers)
