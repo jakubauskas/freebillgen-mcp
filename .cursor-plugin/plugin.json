@@ -1,7 +1,7 @@
 {
   "name": "freebillgen",
   "displayName": "FreeBillGen",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Review overdue invoices by currency, check invoice status, and prepare invoice drafts for approval in FreeBillGen.",
   "author": {
     "name": "FreeBillGen"
