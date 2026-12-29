@@ -39,13 +39,16 @@ Open `/mcps` in a new session and choose the native OAuth flow. To expose the wo
 | `/freebillgen-overdue-balances` | “Show my overdue invoice balances by currency and age.” |
 | `/freebillgen-draft-from-hours` | “Prepare a draft from these approved hours. Show the amounts before preparing it in FreeBillGen.” |
 
-The overdue review uses remaining balances, includes partial payments and checks the full list if pagination is available. The draft workflow shows the amounts and asks you to confirm before calling the proposal tool. FreeBillGen-funded invoice draft preparation uses 1 AI credit per run. FreeBillGen may use a suitable connected AI provider key instead, in which case your provider may charge you. Reminder proposals use zero AI credits.
+The overdue review can now show balances and invoice counts by age without downloading individual invoices. It keeps currencies separate, accounts for partial payments and credit notes and leaves amounts that are still current out of the overdue total. For one company, supply its public ID from a trusted source. A company filter narrows the report within your approved account.
+
+Older installations can still use the paginated invoice list for a whole-account review. For a specific client or invoice numbers, request the detail explicitly. [Read the tool and permissions guide](https://freebillgen.com/freebillgen-mcp.md).
+The draft workflow shows the amounts and asks you to confirm before calling the proposal tool. FreeBillGen-funded invoice draft preparation uses 1 AI credit per run. FreeBillGen may use a suitable connected AI provider key instead, in which case your provider may charge you. Reminder proposals use zero AI credits.
 
 ## Account access
 
 | Access | What FreeBillGen exposes |
 | --- | --- |
-| Invoice read | List documents, read an invoice or its status, get a temporary PDF link for a finalized document, and read the AI credit balance |
+| Invoice read | Review aging totals, list documents, read an invoice or its status, get a temporary PDF link for a finalized document, and read the AI credit balance |
 | Client read | Look up clients and their contact details |
 | Work queue read | Read the account's work queue |
 | Draft proposals | Prepare an invoice draft or a reminder for your review in FreeBillGen |
